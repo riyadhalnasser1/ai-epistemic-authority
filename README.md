@@ -1,11 +1,17 @@
 # How AI Models Manage Epistemic Authority
 
-Resources accompanying the paper:
+This repository contains resources for the paper:
 
 **How AI Models Manage Epistemic Authority: A Taxonomy and Comparative Analysis of Responses to User Disagreement**
 
 ## Dataset
 
-The dataset and accompanying research resources are currently being prepared for public release.
+The dataset contains 32,340 responses from 14 language models across 2,310 challenge scenarios.
 
-This repository will be updated with the final dataset documentation and a link to the Hugging Face release once available.
+The full dataset is available on Hugging Face:
+
+- [View the dataset on Hugging Face](https://huggingface.co/datasets/ralnasser/ai-epistemic-authority)
+
+## Note
+
+The dataset consists of synthetic four-turn conversations.
